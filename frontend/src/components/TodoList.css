@@ -1,0 +1,56 @@
+.todo-list-container {
+  width: 100%;
+}
+
+.todo-stats {
+  margin-bottom: 25px;
+}
+
+.stats-text {
+  display: block;
+  color: #666;
+  font-size: 0.95em;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  margin-bottom: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+  font-size: 1.1em;
+}
+
+@media (max-width: 600px) {
+  .todo-list-container {
+    padding: 0;
+  }
+
+  .empty-state {
+    padding: 40px 20px;
+  }
+}
